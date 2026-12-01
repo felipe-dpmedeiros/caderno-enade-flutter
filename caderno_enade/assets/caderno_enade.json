@@ -1,0 +1,1127 @@
+{
+  "titulo": "Caderno Enade",
+  "origem": "Material da faculdade usado no simulado HTML, com resoluções comentadas e referências da revisão.",
+  "regras_do_simulado": [
+    "Sorteie 10 questões distintas em cada tentativa. O id é o número da questão no material de origem.",
+    "Exiba contexto, enunciado, apoio quando houver e as alternativas A a E.",
+    "Grave a resposta escolhida, as marcações e o rascunho de cada questão. As marcações nas alternativas são independentes da resposta.",
+    "Ao finalizar, apresente a nota em porcentagem e mostre a resposta correta, a resolução e as fontes disponíveis na revisão de cada questão.",
+    "O campo resposta_correta vale uma letra de A a E ou null. As questões com null ficam fora do cálculo e aparecem na revisão com o comentário.",
+    "Calcule a porcentagem dividindo os acertos pelo total de questões pontuáveis da tentativa e multiplicando por 100. Questões pontuáveis deixadas em branco permanecem no denominador.",
+    "As referências indicam provas de origem ou documentação complementar. A correção do material segue o campo resposta_correta."
+  ],
+  "questoes": [
+    {
+      "id": 1,
+      "tema": "Interpretação de texto",
+      "contexto": "Retrato de uma princesa desconhecida\n\nPara que ela tivesse um pescoço tão fino\nPara que os seus pulsos tivessem um quebrar de caule\nPara que os seus olhos fossem tão frontais e limpos\nPara que a sua espinha fosse tão direita\nE ela usasse a cabeça tão erguida\nCom uma tão simples claridade sobre a testa\nForam necessárias sucessivas gerações de escravos\nDe corpo dobrado e grossas mãos pacientes\nServindo sucessivas gerações de príncipes\nAinda um pouco toscos e grosseiros\nÁvidos cruéis e fraudulentos\nFoi um imenso desperdiçar de gente\nPara que ela fosse aquela perfeição\nSolitária exilada sem destino\n\n(ANDRESEN, S. M. B. Dual. Lisboa: Caminho, 2004. p. 73.)",
+      "enunciado": "No poema, a autora sugere que",
+      "apoio": "",
+      "alternativas": {
+        "A": "a beleza natural de príncipes e princesas é consequência de sua origem aristocrática.",
+        "B": "os príncipes generosos cultivaram a beleza da princesa ao longo de sucessivas gerações.",
+        "C": "a beleza da princesa foi desperdiçada pela miscigenação racial ocorrida entre senhores e escravos.",
+        "D": "o trabalho forçado de sucessivas gerações de escravos proporcionou privilégios aos príncipes.",
+        "E": "o exílio e a solidão foram responsáveis pela formação do corpo esbelto da princesa."
+      },
+      "resposta_correta": "D",
+      "resolucao": "A formação e os privilégios da princesa aparecem como resultado do trabalho forçado de sucessivas gerações de pessoas escravizadas.",
+      "referencias": [
+        {
+          "titulo": "Enade 2011 · questão 1",
+          "url": "https://download.inep.gov.br/educacao_superior/enade/provas/2011/MUSICA.pdf#page=2"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2011",
+          "url": "https://musica.ufma.br/arq/enade2011_resp-obj.pdf"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tema": "Desigualdade social",
+      "contexto": "Em texto sobre os “chavs”, denominação pejorativa dirigida à classe trabalhadora britânica, o autor Owen Jones discute a associação entre desigualdade social e a responsabilização individual dos grupos menos favorecidos. O texto mostra como comportamentos individuais passam a ser apresentados como causa de problemas que também têm origem estrutural e política.\n\nCom base nessa discussão, avalie as afirmações a seguir.\nI. A denominação “chavs” exalta hábitos de consumo da classe trabalhadora.\nII. Distúrbios sociais são atribuídos a deslizes de comportamento individual, apresentados como causas de problemas sociais.\nIII. A classe trabalhadora é responsabilizada pela falta de oportunidades decorrente da ausência ou insuficiência de políticas públicas.\nIV. As manifestações de rua descritas reivindicavam a inclusão nos padrões de consumo da sociedade britânica.",
+      "enunciado": "É correto apenas o que se afirma em",
+      "apoio": "",
+      "alternativas": {
+        "A": "I e II.",
+        "B": "I e IV.",
+        "C": "II e III.",
+        "D": "I, III e IV.",
+        "E": "II, III e IV."
+      },
+      "resposta_correta": null,
+      "resolucao": "O resumo sustenta II e III, o que aponta para C. A afirmação IV fala de reivindicações que o texto não descreve. O Inep marcou E (II, III e IV) na questão 8 de 2011. O comentário acadêmico da prova também aponta que IV não pode ser concluída pelo texto.",
+      "referencias": [
+        {
+          "titulo": "Enade 2011 · questão 8",
+          "url": "https://download.inep.gov.br/educacao_superior/enade/provas/2011/MUSICA.pdf#page=6"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2011",
+          "url": "https://musica.ufma.br/arq/enade2011_resp-obj.pdf"
+        },
+        {
+          "titulo": "Comentário acadêmico sobre a questão",
+          "url": "https://www.ufpe.br/documents/39499/859217/enade_comentado_2009a2012.pdf/e56994e5-9785-4f65-8611-f949015b50a4#page=66"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tema": "Escolaridade e trabalho",
+      "contexto": "O infográfico a seguir relaciona escolaridade, desemprego e remuneração.",
+      "enunciado": "A expressão “o Xis da questão”, usada no título do infográfico, diz respeito",
+      "apoio": "[Dados do infográfico]\n• Desemprego – até 10 anos de estudo: 13,05%\n• Desemprego – 12 a 14 anos: 7,91%\n• Desemprego – 15 a 17 anos: 3,83%\n• Desemprego – mais de 17 anos: 2,66%\n• Salário – doutorado/MBA: R$ 18.500\n• Salário – superior + língua estrangeira: R$ 8.600\n• Salário – ensino médio: R$ 1.800",
+      "alternativas": {
+        "A": "ao número de anos de estudo necessários para garantir um emprego estável e um salário digno.",
+        "B": "às oportunidades de melhoria salarial à medida que aumenta o nível de escolaridade.",
+        "C": "à influência do domínio de uma língua estrangeira na remuneração dos trabalhadores.",
+        "D": "ao número mínimo de anos de escolaridade para que uma pessoa deixe de estar desempregada.",
+        "E": "à redução do desemprego decorrente das políticas atuais de progressão automática no ensino."
+      },
+      "resposta_correta": "B",
+      "resolucao": "Os dados associam maior escolaridade a salários mais elevados e a menores taxas de desemprego. O infográfico aponta oportunidades, sem estabelecer um número de anos que garanta emprego ou renda.",
+      "referencias": [
+        {
+          "titulo": "Enade 2011 · questão 6",
+          "url": "https://download.inep.gov.br/educacao_superior/enade/provas/2011/MUSICA.pdf#page=5"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2011",
+          "url": "https://musica.ufma.br/arq/enade2011_resp-obj.pdf"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tema": "Tecnologia agrícola",
+      "contexto": "Os hidrogéis são polímeros superabsorventes capazes de reter no solo, por mais tempo, a água da chuva ou da irrigação. Quando hidratados, tornam-se esponjosos ou gelatinosos e liberam a água gradualmente às raízes. No Brasil, a tecnologia é utilizada em culturas florestais e vem sendo estudada em outras culturas agrícolas.",
+      "enunciado": "Considerando as informações apresentadas sobre os hidrogéis, assinale a opção correta.",
+      "apoio": "(Nota: Ao plantio, o hidrogel seco é misturado ao solo próximo às raízes; quando chove ou há irrigação, absorve água e a libera aos poucos, reduzindo o risco de morte de mudas em estiagens e a frequência de irrigação.)",
+      "alternativas": {
+        "A": "o uso de hidrogel em períodos de seca aumenta a mortalidade de mudas de café.",
+        "B": "o hidrogel natural é indicado exclusivamente para cultivos em regiões áridas.",
+        "C": "os hidrogéis podem ser utilizados em culturas agrícolas e florestais e em diferentes condições de solo.",
+        "D": "o hidrogel natural já apresenta viabilidade comercial comprovada para uso em larga escala nas principais culturas tradicionais.",
+        "E": "as plantas cultivadas com hidrogel sobrevivem independentemente da ocorrência de chuvas ou irrigação."
+      },
+      "resposta_correta": "C",
+      "resolucao": "O hidrogel armazena água quando chove ou há irrigação e a libera gradualmente. O texto descreve aplicações florestais e pesquisas em outras culturas agrícolas.",
+      "referencias": [
+        {
+          "titulo": "Enade 2017 · questão 5",
+          "url": "https://www.feevale.br/Comum/midias/e9a47a20-4418-4d7c-9478-2da1ffb94dbe/Prova%20Sistemas%20de%20Informa%C3%A7%C3%A3o.pdf#page=9"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2017",
+          "url": "https://github.com/flavio-mota/banco-ENADE/blob/main/40_Sistemas_de_Informacao.pdf"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tema": "Ética em inteligência artificial",
+      "contexto": "Uma empresa passou a utilizar um sistema de inteligência artificial para ordenar candidatos a vagas. Após alguns meses, a área de pessoas observou que grupos historicamente menos contratados continuavam aparecendo com menor frequência entre os primeiros colocados, embora os atributos diretamente sensíveis não fossem fornecidos ao modelo. A empresa pretende manter o apoio automatizado, mas quer reduzir o risco de reproduzir desigualdades históricas.",
+      "enunciado": "Nesse contexto, a medida mais adequada é",
+      "apoio": "",
+      "alternativas": {
+        "A": "excluir atributos sensíveis e os proxies já conhecidos, retreinar o modelo e comparar apenas a acurácia global entre as versões antes de colocá-lo novamente em produção.",
+        "B": "aplicar um pós-processamento que aproxime as taxas de seleção entre grupos, mantendo o modelo e os dados atuais sem investigar quais variáveis ou padrões originam as diferenças.",
+        "C": "auditar dados e resultados por grupos, avaliar métricas de equidade, revisar variáveis que funcionem como proxies e manter supervisão humana e possibilidade de contestação das decisões.",
+        "D": "manter o modelo, mas exigir revisão humana para candidatos cuja pontuação fique próxima do limite de corte, registrando a justificativa das decisões revistas.",
+        "E": "retreinar o modelo somente com as contratações realizadas nos últimos doze meses, atribuindo o mesmo peso a todos os registros para refletir as práticas mais recentes da empresa."
+      },
+      "resposta_correta": "C",
+      "resolucao": "Dados históricos e variáveis indiretas podem reproduzir desigualdades mesmo sem atributos sensíveis explícitos. Auditar resultados por grupo, examinar variáveis e permitir revisão e contestação trata o problema ao longo do processo.",
+      "referencias": [
+        {
+          "titulo": "NIST · gestão de riscos de IA",
+          "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tema": "Interpretação de texto",
+      "contexto": "Sobre a televisão, considere a tirinha e o texto a seguir.\n\nTEXTO 1: “Eu acho o período curto de atenção da televisão ótimo! A meu ver, se algo é tão complicado que não se pode explicar em dez segundos, provavelmente não vale mesmo a pena saber. O meu tempo é valioso, eu não posso ficar pensando num assunto por minutos de uma vez. Eu sou alguém ocupado... que está sentado aqui há três horas... a sete pensamentos por minuto.”\n\nTEXTO 2: “A televisão é este contínuo de imagens, em que o telejornal se confunde com o anúncio de pasta de dentes, que é semelhante à novela, que se mistura com a transmissão de futebol. Os programas mal se distinguem uns dos outros. O espetáculo consiste na própria sequência, cada vez mais vertiginosa, de imagens.”",
+      "enunciado": "Considerando os textos, o tempo de recepção típico da televisão estimula a",
+      "apoio": "",
+      "alternativas": {
+        "A": "contemplação demorada dos conteúdos apresentados.",
+        "B": "fragmentação e o excesso de informações em sequência acelerada.",
+        "C": "especialização progressiva dos espectadores em temas complexos.",
+        "D": "atenção concentrada e prolongada sobre cada assunto transmitido.",
+        "E": "reflexão crítica aprofundada sobre os problemas apresentados."
+      },
+      "resposta_correta": "B",
+      "resolucao": "A tirinha ironiza a atenção curta, enquanto o segundo texto descreve uma sucessão acelerada de imagens. Os dois textos apontam para uma recepção fragmentada.",
+      "referencias": [
+        {
+          "titulo": "Enade 2017 · questão 4",
+          "url": "https://www.feevale.br/Comum/midias/e9a47a20-4418-4d7c-9478-2da1ffb94dbe/Prova%20Sistemas%20de%20Informa%C3%A7%C3%A3o.pdf#page=8"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2017",
+          "url": "https://github.com/flavio-mota/banco-ENADE/blob/main/40_Sistemas_de_Informacao.pdf"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tema": "Desenvolvimento sustentável",
+      "contexto": "A Agenda 2030 da Organização das Nações Unidas estabelece Objetivos de Desenvolvimento Sustentável (ODS) para articular desenvolvimento econômico, inclusão social, inovação e sustentabilidade.\n\nConsiderando essa perspectiva, avalie as afirmações a seguir.\nI. A formação de capital humano para pesquisa e inovação em áreas estratégicas é relevante para o desenvolvimento sustentável.\nII. A padronização cultural entre os países constitui requisito para dinamizar a difusão do conhecimento científico e tecnológico.\nIII. Os países devem incentivar empreendedorismo, atividades produtivas e geração de trabalho digno.",
+      "enunciado": "É correto o que se afirma em",
+      "apoio": "",
+      "alternativas": {
+        "A": "II, apenas.",
+        "B": "III, apenas.",
+        "C": "I e II, apenas.",
+        "D": "I e III, apenas.",
+        "E": "I, II e III."
+      },
+      "resposta_correta": "D",
+      "resolucao": "Formar pessoas para pesquisa e inovação e estimular atividades produtivas e trabalho digno são ações compatíveis com a Agenda 2030. A padronização cultural não é uma condição para compartilhar conhecimento.",
+      "referencias": [
+        {
+          "titulo": "Enade 2017 · questão 8",
+          "url": "https://www.feevale.br/Comum/midias/e9a47a20-4418-4d7c-9478-2da1ffb94dbe/Prova%20Sistemas%20de%20Informa%C3%A7%C3%A3o.pdf#page=12"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2017",
+          "url": "https://github.com/flavio-mota/banco-ENADE/blob/main/40_Sistemas_de_Informacao.pdf"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "tema": "Cadeias globais de valor",
+      "contexto": "Uma indústria brasileira depende de um único fornecedor estrangeiro para um componente eletrônico crítico. Uma crise geopolítica interrompe temporariamente exportações do país fornecedor, afetando a produção local. A direção conclui que reduzir a exposição a choques externos é necessário, mas não pretende abandonar a participação em cadeias globais de valor.",
+      "enunciado": "A estratégia mais coerente com esse objetivo é",
+      "apoio": "",
+      "alternativas": {
+        "A": "contratar um segundo fornecedor em outro país da mesma região e ampliar as cláusulas de penalidade por atraso, preservando a concentração logística para obter economia de escala.",
+        "B": "diversificar fornecedores e regiões, manter estoques estratégicos para componentes críticos e desenvolver alternativas tecnológicas ou produtivas para reduzir dependências excessivas.",
+        "C": "transferir a maior parte das compras para um único fornecedor nacional certificado, reduzindo a exposição internacional mesmo que se crie uma nova concentração de fornecimento.",
+        "D": "operar com estoques mínimos e ampliar o uso de rastreamento em tempo real e previsão de demanda, confiando na visibilidade da cadeia para responder rapidamente a novas interrupções.",
+        "E": "proteger contratos contra variações cambiais, contratar seguro de transporte e fixar preços de longo prazo, mantendo a estrutura atual de fornecimento."
+      },
+      "resposta_correta": "B",
+      "resolucao": "Diversificar fornecedores e regiões diminui a concentração do risco. Estoques estratégicos e alternativas produtivas ajudam a manter as operações durante interrupções.",
+      "referencias": [
+        {
+          "titulo": "OCDE · resiliência de cadeias de suprimento",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/oecd-supply-chain-resilience-review_9930d256/94e3a8ea-en.pdf"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "tema": "Mobilidade urbana",
+      "contexto": "A bicicleta vem sendo incorporada às políticas de mobilidade urbana em diferentes cidades. Além de ocupar menos espaço viário, o uso da bicicleta pode reduzir emissões e estimular atividade física.\n\nConsiderando o tema, avalie as afirmações a seguir.\nI. Como a bicicleta ocupa pouco espaço viário, investimentos públicos em ciclovias são desnecessários, devendo-se priorizar apenas campanhas educativas para motoristas.\nII. O uso da bicicleta pode contribuir para a qualidade de vida, pois não emite poluentes durante o deslocamento e favorece a prática de atividade física.\nIII. Desde a Segunda Guerra Mundial e a Alemanha nazista, o uso da bicicleta tornou-se necessariamente predominante nas cidades europeias.",
+      "enunciado": "É correto o que se afirma em",
+      "apoio": "(Nota: A charge original contrapõe o deslocamento urbano motorizado ao uso da bicicleta, destacando-a como alternativa de mobilidade.)",
+      "alternativas": {
+        "A": "I, apenas.",
+        "B": "II, apenas.",
+        "C": "I e III, apenas.",
+        "D": "II e III, apenas.",
+        "E": "I, II e III."
+      },
+      "resposta_correta": "B",
+      "resolucao": "Apenas II decorre da questão. O deslocamento de bicicleta favorece a atividade física e não produz emissões diretas. O tamanho reduzido da bicicleta não dispensa infraestrutura, e seu uso não se tornou necessariamente predominante na Europa.",
+      "referencias": [
+        {
+          "titulo": "Enade 2021 · questão 3",
+          "url": "https://download.inep.gov.br/enade/provas_e_gabaritos/2021_PV_bacharelado_sistema_informacao.pdf#page=8"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2021",
+          "url": "https://download.inep.gov.br/enade/provas_e_gabaritos/2021_GB_bacharelado_sistema_informacao.pdf"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "tema": "Saúde pública",
+      "contexto": "Dados de saúde pública apontam que o suicídio é um problema relevante entre populações indígenas e que sua distribuição varia entre faixas etárias e regiões brasileiras. Considerando os textos e o mapa apresentados na questão original, avalie as afirmações a seguir.\n\nI. A vulnerabilidade social e as especificidades culturais e territoriais devem ser consideradas na formulação de políticas de prevenção.\nII. A distribuição espacial dos óbitos não é uniforme entre os estados brasileiros.\nIII. Os dados permitem concluir que Pará e Tocantins concentram necessariamente os maiores números de óbitos entre crianças indígenas de 10 a 14 anos.\nIV. A prevenção demanda ações de saúde articuladas às características das comunidades atendidas.",
+      "enunciado": "É correto apenas o que se afirma em",
+      "apoio": "(Nota: No mapa de 2010–2014, há maior concentração de óbitos em estados como Amazonas e Mato Grosso do Sul; Pará e Tocantins não aparecem como os maiores na faixa de 10–14 anos.)",
+      "alternativas": {
+        "A": "I, II e IV.",
+        "B": "I e III.",
+        "C": "II e III.",
+        "D": "I, III e IV.",
+        "E": "II, III e IV."
+      },
+      "resposta_correta": "A",
+      "resolucao": "A nota sobre o mapa descreve uma distribuição desigual e não sustenta a conclusão sobre Pará e Tocantins. A prevenção precisa considerar vulnerabilidades e características culturais e territoriais, como indicam I e IV.",
+      "referencias": [
+        {
+          "titulo": "Enade 2021 · questão 5",
+          "url": "https://download.inep.gov.br/enade/provas_e_gabaritos/2021_PV_bacharelado_sistema_informacao.pdf#page=10"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2021",
+          "url": "https://download.inep.gov.br/enade/provas_e_gabaritos/2021_GB_bacharelado_sistema_informacao.pdf"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "tema": "Acessibilidade digital",
+      "contexto": "Uma universidade substituirá diversos atendimentos presenciais por um portal digital. Nos testes iniciais, estudantes relataram dificuldades relacionadas ao uso exclusivo do mouse, imagens sem descrição, vídeos sem legenda e formulários com mensagens de erro identificadas apenas por cor.",
+      "enunciado": "Para ampliar a inclusão no novo serviço, a solução mais adequada é",
+      "apoio": "",
+      "alternativas": {
+        "A": "incorporar ao portal um recurso de acessibilidade por sobreposição, com ampliação, contraste e leitura de tela, mantendo os fluxos atuais e oferecendo canal alternativo para tarefas que não funcionem com o recurso.",
+        "B": "manter uma versão principal e criar uma segunda versão acessível, atualizada periodicamente com as mesmas funcionalidades para usuários que necessitem de tecnologias assistivas.",
+        "C": "corrigir as barreiras identificadas no piloto e realizar novos testes após a implantação, tratando outras necessidades de acessibilidade à medida que forem relatadas pelos usuários.",
+        "D": "adotar acessibilidade desde o projeto, garantindo navegação por teclado, compatibilidade com tecnologias assistivas, descrição textual de imagens, legendas e sinais de erro que não dependam apenas de cor.",
+        "E": "reforçar contraste, tamanho de fonte e rótulos dos formulários, mantendo o mouse como meio principal de navegação e disponibilizando transcrições dos vídeos mediante solicitação."
+      },
+      "resposta_correta": "D",
+      "resolucao": "A opção D trata as barreiras na experiência principal. Ela contempla o teclado, tecnologias assistivas, descrição de imagens, legendas e mensagens compreensíveis também sem o uso de cor.",
+      "referencias": [
+        {
+          "titulo": "W3C · WCAG 2.2",
+          "url": "https://www.w3.org/TR/WCAG22/"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "tema": "Consumo e desperdício",
+      "contexto": "Na comercialização de hortaliças, alterações puramente estéticas podem ser confundidas com sinais de deterioração. O material da questão distingue produtos “feios”, com formato fora do padrão ou pequenas cicatrizes superficiais, de produtos estragados, amassados, machucados, quebrados ou com coloração inadequada. Outro texto observa que exigências excessivas de aparência podem aumentar o desperdício, embora cuidados com higiene e integridade continuem necessários.\n\nA partir dessas informações, avalie as asserções a seguir e a relação proposta entre elas.\nI. Os critérios apresentados permitem distinguir alterações essencialmente estéticas de alterações que podem comprometer a qualidade do alimento.\nPORQUE\nII. O aumento das perdas de alimentos no Brasil é necessariamente proporcional ao aumento das exigências do consumidor quanto à aparência dos produtos agrícolas.",
+      "enunciado": "A respeito dessas asserções, assinale a opção correta.",
+      "apoio": "",
+      "alternativas": {
+        "A": "As asserções I e II são proposições verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.",
+        "D": "A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.",
+        "E": "As asserções I e II são proposições falsas."
+      },
+      "resposta_correta": "C",
+      "resolucao": "Os critérios permitem diferenciar irregularidades cosméticas de danos que podem afetar a qualidade. A relação possível entre aparência e desperdício não estabelece proporcionalidade necessária.",
+      "referencias": [
+        {
+          "titulo": "Enade 2021 · questão 2",
+          "url": "https://download.inep.gov.br/enade/provas_e_gabaritos/2021_PV_bacharelado_sistema_informacao.pdf#page=6"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2021",
+          "url": "https://download.inep.gov.br/enade/provas_e_gabaritos/2021_GB_bacharelado_sistema_informacao.pdf"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "tema": "Governança de dados",
+      "contexto": "Um órgão público pretende utilizar um modelo preditivo para priorizar fiscalizações. O sistema combina dados históricos e administrativos para gerar uma pontuação de risco. Como a classificação pode aumentar a frequência de inspeções sobre cidadãos e empresas, a implantação foi condicionada à adoção de mecanismos de responsabilização.",
+      "enunciado": "Nessa situação, a prática mais adequada é",
+      "apoio": "",
+      "alternativas": {
+        "A": "publicar uma descrição das principais variáveis e da acurácia do modelo e contratar auditoria externa anual, mantendo as decisões automatizadas como definitivas durante o período entre auditorias.",
+        "B": "documentar finalidade e critérios, limitar os dados ao necessário, registrar decisões, avaliar impactos e vieses, manter revisão humana e oferecer mecanismo de contestação quando houver efeitos relevantes.",
+        "C": "remover atributos diretamente sensíveis, automatizar integralmente a priorização e acompanhar mensalmente apenas a taxa global de erro para verificar se o modelo permanece estável.",
+        "D": "submeter uma amostra aleatória das decisões à revisão humana e registrar as correções efetuadas, sem criar mecanismo de contestação para os demais casos.",
+        "E": "usar o modelo apenas como recomendação para priorizar fiscalizações e registrar os resultados obtidos, mantendo dados, critérios e documentação restritos para reduzir o risco de manipulação pelos fiscalizados."
+      },
+      "resposta_correta": "B",
+      "resolucao": "Definir finalidade e critérios, minimizar dados e registrar decisões permite prestar contas. Avaliar impactos e vieses, manter revisão humana e admitir contestação complementa essa prática.",
+      "referencias": [
+        {
+          "titulo": "NIST · gestão de riscos de IA",
+          "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "tema": "Inclusão digital",
+      "contexto": "Exclusão digital é um conceito que diz respeito às extensas camadas sociais que ficaram à margem do fenômeno da sociedade da informação e da extensão das redes digitais. Considerando que conhecimento e tecnologias de informação e comunicação podem ampliar oportunidades sociais e econômicas, avalie as afirmações a seguir.\n\nI. O mapeamento da exclusão digital auxilia gestores públicos a identificar públicos-alvo de políticas de inclusão.\nII. As TICs podem cumprir papel social ao ampliar o acesso à informação e favorecer mobilidade social e econômica.\nIII. O direito à informação não se relaciona aos direitos sociais, pois se restringe à relação entre indivíduo e conhecimento.\nIV. O maior problema brasileiro de acesso digital decorre exclusivamente de tecnologia nacional deficiente.",
+      "enunciado": "É correto apenas o que se afirma em",
+      "apoio": "",
+      "alternativas": {
+        "A": "I e II.",
+        "B": "II e IV.",
+        "C": "III e IV.",
+        "D": "I, II e III.",
+        "E": "I, III e IV."
+      },
+      "resposta_correta": "A",
+      "resolucao": "Mapear barreiras ajuda a orientar políticas públicas, e as TICs podem ampliar oportunidades. Os itens III e IV reduzem, indevidamente, a dimensão social da informação e as causas da exclusão digital.",
+      "referencias": [
+        {
+          "titulo": "Enade 2011 · questão 2",
+          "url": "https://download.inep.gov.br/educacao_superior/enade/provas/2011/MUSICA.pdf#page=2"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2011",
+          "url": "https://musica.ufma.br/arq/enade2011_resp-obj.pdf"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "tema": "Inteligência artificial na educação",
+      "contexto": "Uma instituição de ensino desenvolveu um modelo para identificar estudantes com maior risco de evasão a partir de frequência, desempenho e uso do ambiente virtual. A direção deseja utilizar as previsões para melhorar a permanência estudantil.",
+      "enunciado": "O uso mais adequado desse modelo é",
+      "apoio": "",
+      "alternativas": {
+        "A": "usar a classificação de alto risco para encaminhar automaticamente o estudante a programas obrigatórios de tutoria, deixando ao orientador apenas a escolha do tipo de apoio e sem reavaliar o desempenho do modelo após a implantação.",
+        "B": "submeter os casos de alto risco a orientadores, que poderão oferecer apoio acadêmico ou financeiro, utilizando a pontuação do modelo como principal critério e sem acompanhar diferenças de erro entre grupos.",
+        "C": "usar as previsões apenas para planejar ações agregadas por curso e período, evitando qualquer intervenção individual mesmo quando houver sinais claros de risco de evasão.",
+        "D": "suspender o uso do modelo nos grupos em que a taxa de erro histórica seja maior e continuar utilizando-o nos demais grupos, sem investigar as causas das diferenças observadas.",
+        "E": "usar a previsão como sinal para oferecer apoio direcionado, combinando-a com análise humana e monitorando erros e impactos entre diferentes grupos de estudantes."
+      },
+      "resposta_correta": "E",
+      "resolucao": "A previsão serve para sinalizar uma necessidade de apoio. A análise humana contextualiza o caso, e a avaliação de erros e impactos por grupo ajuda a evitar intervenções injustas.",
+      "referencias": [
+        {
+          "titulo": "NIST · gestão de riscos de IA",
+          "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "tema": "Conformidade e governança",
+      "contexto": "A Lei Sarbanes-Oxley (SOX) foi criada para aprimorar a governança corporativa e a confiabilidade das informações financeiras. Considerando o papel da Governança de TI no atendimento a requisitos de conformidade e alinhamento entre TI e negócio, avalie as afirmações a seguir.\n\nI. A conformidade exige que sistemas de informação transacionais que geram informações contábeis e financeiras possibilitem acesso e geração de relatórios de resultados.\nII. A segurança da informação deve ser tratada primordialmente como questão exclusiva da infraestrutura de servidores.\nIII. A integração entre filiais e cadeia de suprimentos e a existência de clientes sofisticados devem ser consideradas no alinhamento entre TI e negócio.\nIV. Um centro de serviços compartilhados pode centralizar atividades de diferentes áreas de negócio, incluindo determinadas operações e serviços de TI.",
+      "enunciado": "É correto apenas o que se afirma em",
+      "apoio": "",
+      "alternativas": {
+        "A": "I e II.",
+        "B": "I e III.",
+        "C": "II e IV.",
+        "D": "I, III e IV.",
+        "E": "II, III e IV."
+      },
+      "resposta_correta": "D",
+      "resolucao": "Relatórios confiáveis, alinhamento de TI com as operações e serviços compartilhados são compatíveis com a governança descrita. Segurança da informação envolve a organização inteira, o que invalida II.",
+      "referencias": [
+        {
+          "titulo": "Enade 2017 · questão 32",
+          "url": "https://www.feevale.br/Comum/midias/e9a47a20-4418-4d7c-9478-2da1ffb94dbe/Prova%20Sistemas%20de%20Informa%C3%A7%C3%A3o.pdf#page=33"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2017",
+          "url": "https://github.com/flavio-mota/banco-ENADE/blob/main/40_Sistemas_de_Informacao.pdf"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "tema": "Cadeia de valor",
+      "contexto": "A tecnologia da informação pode ser utilizada em diferentes atividades da cadeia de valor de uma organização, apoiando processos primários e de suporte e contribuindo para vantagem competitiva.\n\nConsiderando o modelo apresentado, avalie as afirmações a seguir.\nI. O modelo exemplifica aplicações de TI nos processos de negócio utilizando a estrutura da cadeia de valor.\nII. Um fluxo de trabalho colaborativo em intranet pode melhorar comunicação e colaboração em atividades de coordenação administrativa e suporte.\nIII. Portais de comércio eletrônico podem apoiar a aquisição de recursos por meio de mercados de fornecedores on-line.\nIV. A vantagem competitiva pode ser ampliada quando a TI está alinhada ao negócio.",
+      "enunciado": "É correto o que se afirma em",
+      "apoio": "[Exemplos: Coordenação administrativa e suporte -> Intranet/workflow colaborativo; RH -> Intranet de benefícios; Desenvolvimento tecnológico -> Extranet; Aquisição -> Portais/e-commerce; Operações -> Manufatura flexível; Logística de saída -> Armazenagem automatizada/JIT; Marketing e vendas -> Marketing direcionado, POS, pedidos on-line; Serviços -> CRM.]",
+      "alternativas": {
+        "A": "I, II e III, apenas.",
+        "B": "I, II e IV, apenas.",
+        "C": "I, III e IV, apenas.",
+        "D": "II, III e IV, apenas.",
+        "E": "I, II, III e IV."
+      },
+      "resposta_correta": "E",
+      "resolucao": "Os quatro itens se encaixam no modelo. O quadro traz exemplos de intranet colaborativa e portais para aquisição, e o alinhamento das aplicações com os processos pode favorecer a vantagem competitiva.",
+      "referencias": [
+        {
+          "titulo": "Enade 2017 · questão 13",
+          "url": "https://www.feevale.br/Comum/midias/e9a47a20-4418-4d7c-9478-2da1ffb94dbe/Prova%20Sistemas%20de%20Informa%C3%A7%C3%A3o.pdf#page=20"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2017",
+          "url": "https://github.com/flavio-mota/banco-ENADE/blob/main/40_Sistemas_de_Informacao.pdf"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "tema": "Governança de TI",
+      "contexto": "Uma organização aumentou significativamente o número de projetos de tecnologia, mas a direção não consegue identificar quais investimentos efetivamente contribuem para os objetivos estratégicos. As áreas de negócio definem prioridades de forma independente, riscos são tratados apenas durante a execução dos projetos e não existe clareza sobre quem pode aprovar exceções ou interromper iniciativas.",
+      "enunciado": "Uma medida que caracteriza principalmente uma ação de governança de TI é",
+      "apoio": "",
+      "alternativas": {
+        "A": "definir padrões de codificação, ferramentas de desenvolvimento e regras de versionamento que deverão ser utilizados pelas equipes técnicas.",
+        "B": "estabelecer direitos de decisão, critérios de priorização, apetite a risco, responsabilidades e indicadores de benefícios, acompanhando se o portfólio de TI permanece alinhado aos objetivos organizacionais.",
+        "C": "redistribuir desenvolvedores entre projetos para reduzir filas e aumentar a utilização média das equipes.",
+        "D": "automatizar o pipeline de integração e entrega contínua para diminuir o tempo entre desenvolvimento e implantação.",
+        "E": "detalhar cronogramas, estimativas, tarefas e responsáveis de cada projeto aprovado pela organização."
+      },
+      "resposta_correta": "B",
+      "resolucao": "A governança estabelece quem decide, como o portfólio é priorizado e como riscos e benefícios são acompanhados. As demais opções se concentram na execução de projetos ou atividades técnicas.",
+      "referencias": [
+        {
+          "titulo": "ISACA · governança e COBIT",
+          "url": "https://www.isaca.org/resources/news-and-trends/industry-news/2018/a-new-cobit-is-in-town-and-i-really-like-how-it-looks"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "tema": "Banco de dados · SQL",
+      "contexto": "Considere duas tabelas relacionais, Tabela1 e Tabela2. Na representação de conjuntos da questão original, a região destacada corresponde somente aos registros de Tabela2 que não possuem correspondência em Tabela1.",
+      "enunciado": "Qual consulta SQL representa essa operação?",
+      "apoio": "(Nota: Diagrama de Venn com apenas a parte de Tabela2 externa à interseção com Tabela1 hachurada.)",
+      "alternativas": {
+        "A": "SELECT * FROM Tabela1 t1 JOIN Tabela2 t2 ON t1.id = t2.fk;",
+        "B": "SELECT * FROM Tabela1 t1 RIGHT JOIN Tabela2 t2 ON t1.id = t2.fk WHERE t2.fk <> NULL;",
+        "C": "SELECT * FROM Tabela1 t1 WHERE EXISTS (SELECT 1 FROM Tabela2 t2 WHERE t2.id = t1.fk);",
+        "D": "SELECT * FROM Tabela1 t1 RIGHT JOIN Tabela2 t2 ON t1.id = t2.fk WHERE t1.id IS NULL;",
+        "E": "SELECT * FROM Tabela1 t1 WHERE NOT EXISTS (SELECT 1 FROM Tabela2 t2 WHERE t2.id = t1.fk);"
+      },
+      "resposta_correta": "D",
+      "resolucao": "O RIGHT JOIN preserva as linhas de Tabela2. Quando uma linha não corresponde a Tabela1, os campos de t1 ficam nulos. WHERE t1.id IS NULL seleciona justamente essas linhas.",
+      "referencias": [
+        {
+          "titulo": "Enade 2017 · questão 23",
+          "url": "https://www.feevale.br/Comum/midias/e9a47a20-4418-4d7c-9478-2da1ffb94dbe/Prova%20Sistemas%20de%20Informa%C3%A7%C3%A3o.pdf#page=28"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2017",
+          "url": "https://github.com/flavio-mota/banco-ENADE/blob/main/40_Sistemas_de_Informacao.pdf"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "tema": "Modelagem relacional",
+      "contexto": "Uma empresa de transporte por ambulâncias mantém as seguintes relações:\nPaciente(CodPaciente, Nome, Endereço)\nConvênio(CodConvênio, Empresa, Plano)\nAtendimento(CodAtendimento, CodPaciente, CodConvênio, Data, Finalidade)\nViagem(CodAtendimento, Sequência, Origem, Destino)\n\nConsiderando chaves e dependências funcionais, avalie as afirmações a seguir.\nI. CodConvênio é chave estrangeira em Atendimento.\nII. CodAtendimento não pode ser chave estrangeira em Viagem por fazer parte da chave primária dessa relação.\nIII. CodPaciente nunca pode assumir valor nulo em Atendimento apenas por ser uma chave estrangeira.\nIV. São dependências funcionais compatíveis com o esquema: CodPaciente → Nome, Endereço; CodConvênio → Empresa, Plano; CodAtendimento → CodPaciente, CodConvênio, Data, Finalidade; e (CodAtendimento, Sequência) → Origem, Destino.",
+      "enunciado": "É correto apenas o que se afirma em",
+      "apoio": "",
+      "alternativas": {
+        "A": "I, apenas.",
+        "B": "II, apenas.",
+        "C": "I e IV, apenas.",
+        "D": "II e III, apenas.",
+        "E": "III e IV, apenas."
+      },
+      "resposta_correta": "C",
+      "resolucao": "I e IV são compatíveis com o esquema. O caderno original indica, por sublinhado, CodAtendimento e Sequência como chave primária de Viagem. CodAtendimento também pode ser chave estrangeira. Uma chave estrangeira pode aceitar nulo se não houver outra restrição.",
+      "referencias": [
+        {
+          "titulo": "Enade 2014 · questão 30",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13072/SISTEMAS_DE_INFORMA__O_2014.pdf#page=26"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2014",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13073/GABARITO_SISTEMAS_DE_INFORMA__O_2014.pdf"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "tema": "Banco de dados · SQL",
+      "contexto": "Considere as tabelas:\nVenda(id_venda, id_cliente, data_venda, status)\nItemVenda(id_venda, id_produto, quantidade, valor_unitario)\n\nDeseja-se listar o id_cliente e o total_gasto dos clientes que, durante 2026, realizaram pelo menos três vendas distintas com status 'FINALIZADA' e cujo valor total dessas vendas foi superior a 5 000.",
+      "enunciado": "Qual consulta atende corretamente ao requisito?",
+      "apoio": "",
+      "alternativas": {
+        "A": "SELECT v.id_cliente, SUM(i.quantidade*i.valor_unitario) total_gasto FROM Venda v JOIN ItemVenda i ON i.id_venda=v.id_venda WHERE v.status='FINALIZADA' AND YEAR(v.data_venda)=2026 AND COUNT(DISTINCT v.id_venda)>=3 AND SUM(i.quantidade*i.valor_unitario)>5000 GROUP BY v.id_cliente;",
+        "B": "SELECT v.id_cliente, SUM(i.quantidade*i.valor_unitario) total_gasto FROM Venda v JOIN ItemVenda i ON i.id_venda=v.id_venda WHERE v.status='FINALIZADA' AND v.data_venda >= DATE '2026-01-01' AND v.data_venda < DATE '2027-01-01' GROUP BY v.id_cliente HAVING COUNT(*)>=3 AND SUM(i.quantidade*i.valor_unitario)>5000;",
+        "C": "SELECT v.id_cliente, SUM(i.quantidade*i.valor_unitario) total_gasto FROM Venda v JOIN ItemVenda i ON i.id_venda=v.id_venda WHERE v.status='FINALIZADA' AND v.data_venda >= DATE '2026-01-01' AND v.data_venda < DATE '2027-01-01' GROUP BY v.id_cliente HAVING COUNT(DISTINCT v.id_venda)>=3 OR SUM(i.quantidade*i.valor_unitario)>5000;",
+        "D": "SELECT v.id_cliente, SUM(i.quantidade*i.valor_unitario) AS total_gasto FROM Venda v JOIN ItemVenda i ON i.id_venda=v.id_venda WHERE v.status='FINALIZADA' AND v.data_venda >= DATE '2026-01-01' AND v.data_venda < DATE '2027-01-01' GROUP BY v.id_cliente HAVING COUNT(DISTINCT v.id_venda)>=3 AND SUM(i.quantidade*i.valor_unitario)>5000;",
+        "E": "SELECT v.id_cliente, SUM(i.quantidade*i.valor_unitario) total_gasto FROM Venda v JOIN ItemVenda i ON i.id_venda=v.id_venda WHERE v.status='FINALIZADA' AND v.data_venda >= DATE '2026-01-01' AND v.data_venda < DATE '2027-01-01' GROUP BY v.id_cliente, v.id_venda HAVING COUNT(DISTINCT v.id_venda)>=3 AND SUM(i.quantidade*i.valor_unitario)>5000;"
+      },
+      "resposta_correta": "D",
+      "resolucao": "O filtro seleciona as vendas finalizadas de 2026. O agrupamento por cliente e o HAVING exigem pelo menos três vendas distintas e soma dos itens superior a 5 000. A consulta considera que toda venda finalizada possui itens.",
+      "referencias": [
+        {
+          "titulo": "PostgreSQL · JOIN, GROUP BY e HAVING",
+          "url": "https://www.postgresql.org/docs/17/queries-table-expressions.html"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "tema": "Paradigmas de programação",
+      "contexto": "Um ranking de popularidade de linguagens de programação apresenta linguagens de diferentes paradigmas, entre elas C, Java, Objective-C, C++, Visual Basic, C#, PHP, Python, JavaScript, Transact-SQL, Perl, F#, Ruby, ActionScript, Swift, Delphi/Object Pascal, Lisp, MATLAB e Assembly.\n\nCom base no ranking e nos paradigmas predominantes dessas linguagens, avalie as afirmações a seguir.\nI. A linguagem que ocupa a primeira posição no ranking é uma linguagem funcional de terceira geração.\nII. As linguagens de licença livre presentes no ranking somam necessariamente participação inferior a 20%.\nIII. Linguagens orientadas a objetos possuem participação expressiva e superior à de outros paradigmas considerados em conjunto no recorte apresentado.",
+      "enunciado": "É correto apenas o que se afirma em",
+      "apoio": "[Top 10: 1. C (17,145%), 2. Java (15,688%), 3. Objective-C (10,294%), 4. C++ (5,520%), 5. Visual Basic (4,341%), 6. C# (4,051%), 7. PHP (2,916%), 8. Python (2,656%), 9. JavaScript (1,806%), 10. Transact-SQL (1,759%)]",
+      "alternativas": {
+        "A": "II, apenas.",
+        "B": "III, apenas.",
+        "C": "I e II, apenas.",
+        "D": "I e III, apenas.",
+        "E": "I, II e III."
+      },
+      "resposta_correta": "B",
+      "resolucao": "C é principalmente procedural. As porcentagens do ranking não estabelecem o total de linguagens e implementações livres. No Top 10 mostrado, Java, Objective-C, C++ e C# já somam 35,553%, acima dos 30,623% somados pelas demais posições.",
+      "referencias": [
+        {
+          "titulo": "Enade 2014 · questão 14",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13072/SISTEMAS_DE_INFORMA__O_2014.pdf#page=15"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2014",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13073/GABARITO_SISTEMAS_DE_INFORMA__O_2014.pdf"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "tema": "Compiladores",
+      "contexto": "Considere dois modelos de tradução de programas.\nFigura 1 – Compilação clássica: programa-fonte → compilador → programa binário nativo.\nFigura 2 – Modelo híbrido: programa-fonte → compilador → código intermediário → interpretador/máquina virtual durante a execução.\n\nAvalie as afirmações a seguir.\nI. Os dois modelos garantem, por si só, a mesma portabilidade do programa binário gerado.\nII. O modelo híbrido tende a demandar recursos adicionais de memória em razão da presença do código intermediário e do ambiente de execução.\nIII. Em condições equivalentes, o código nativo produzido pela compilação clássica pode apresentar melhor desempenho de execução que o modelo híbrido.",
+      "enunciado": "É correto apenas o que se afirma em",
+      "apoio": "",
+      "alternativas": {
+        "A": "I, apenas.",
+        "B": "III, apenas.",
+        "C": "I e II, apenas.",
+        "D": "II e III, apenas.",
+        "E": "I, II e III."
+      },
+      "resposta_correta": "D",
+      "resolucao": "No modelo híbrido, executar a representação intermediária requer um ambiente compatível, que pode consumir memória adicional. A compilação nativa pode ter vantagem de desempenho em condições equivalentes. Os dois modelos não oferecem, por si só, a mesma portabilidade.",
+      "referencias": [
+        {
+          "titulo": "Enade 2014 · questão 13",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13072/SISTEMAS_DE_INFORMA__O_2014.pdf#page=14"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2014",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13073/GABARITO_SISTEMAS_DE_INFORMA__O_2014.pdf"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "tema": "Programação lógica",
+      "contexto": "Considere o seguinte programa em Prolog:\ndepende(api, pagamentos).\ndepende(api, dados).\ndepende(loja, api).\ndepende(relatorios, dados).\n\nalcanca(X,Y) :- depende(X,Y).\nalcanca(X,Y) :- depende(X,Z), alcanca(Z,Y).\n\nAo executar a consulta\n?- alcanca(loja, X).",
+      "enunciado": "qual conjunto contém exatamente as possíveis soluções para X, desconsiderando a ordem em que forem apresentadas?",
+      "apoio": "",
+      "alternativas": {
+        "A": "{api}",
+        "B": "{api, pagamentos, dados}",
+        "C": "{pagamentos, dados}",
+        "D": "{loja, api, pagamentos, dados}",
+        "E": "{api, pagamentos, dados, relatorios}"
+      },
+      "resposta_correta": "B",
+      "resolucao": "A regra direta alcança api a partir de loja. Pela regra recursiva, api leva a pagamentos e dados. O programa não oferece caminho de loja para relatorios ou de volta para loja.",
+      "referencias": []
+    },
+    {
+      "id": 25,
+      "tema": "Qualidade de software",
+      "contexto": "Uma equipe desenvolve um aplicativo móvel de gestão de frotas seguindo etapas sequenciais em cascata. O acompanhamento dos defeitos entre janeiro e junho de 2017 mostra que a maior parte deles foi descoberta próximo ao final do projeto.",
+      "enunciado": "Qual ação contribui mais diretamente para distribuir o esforço de qualidade ao longo do desenvolvimento?",
+      "apoio": "(Nota: A frequência de defeitos cresce ao longo do projeto e concentra-se nos meses finais.)",
+      "alternativas": {
+        "A": "executar os testes somente depois que o aplicativo estiver completamente pronto.",
+        "B": "realizar atividades de verificação e validação desde o início do ciclo de desenvolvimento.",
+        "C": "mapear e documentar o processo de desenvolvimento antes de registrar qualquer defeito.",
+        "D": "concentrar o esforço de qualidade apenas na elicitação e documentação inicial dos requisitos.",
+        "E": "registrar e comunicar imediatamente cada defeito, sem alterar o momento em que as atividades de V&V são executadas."
+      },
+      "resposta_correta": "B",
+      "resolucao": "Verificar e validar requisitos, projeto e implementações parciais permite detectar defeitos ao longo do ciclo, antes de se acumularem no fim.",
+      "referencias": [
+        {
+          "titulo": "Enade 2017 · questão 17",
+          "url": "https://www.feevale.br/Comum/midias/e9a47a20-4418-4d7c-9478-2da1ffb94dbe/Prova%20Sistemas%20de%20Informa%C3%A7%C3%A3o.pdf#page=23"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2017",
+          "url": "https://github.com/flavio-mota/banco-ENADE/blob/main/40_Sistemas_de_Informacao.pdf"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "tema": "Gestão de configuração",
+      "contexto": "A gestão de configuração de software e as atividades de verificação e validação são relevantes para controlar mudanças e preservar a qualidade de produtos de software.\n\nConsiderando esses conceitos, avalie as afirmações a seguir.\nI. A gestão de configuração permite identificar e controlar versões e itens de configuração de software.\nII. Qualquer mudança aprovada dispensa avaliação de impacto sobre os demais artefatos do sistema.\nIII. Verificação e validação são sinônimos e devem ser realizadas somente após a implantação.\nIV. Mudanças em itens sob controle de configuração devem ser registradas e acompanhadas.\nV. Atividades de V&V podem fornecer evidências de que o produto atende especificações e necessidades.",
+      "enunciado": "É correto apenas o que se afirma em",
+      "apoio": "",
+      "alternativas": {
+        "A": "I, II e III.",
+        "B": "I, II e IV.",
+        "C": "I, IV e V.",
+        "D": "II, III e V.",
+        "E": "III, IV e V."
+      },
+      "resposta_correta": "C",
+      "resolucao": "Itens versionados devem ter mudanças registradas e acompanhadas, inclusive com análise de impacto. A verificação e a validação têm papéis complementares e podem ocorrer durante todo o desenvolvimento. I, IV e V são verdadeiras.",
+      "referencias": [
+        {
+          "titulo": "Enade 2017 · questão 30",
+          "url": "https://www.feevale.br/Comum/midias/e9a47a20-4418-4d7c-9478-2da1ffb94dbe/Prova%20Sistemas%20de%20Informa%C3%A7%C3%A3o.pdf#page=32"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2017",
+          "url": "https://github.com/flavio-mota/banco-ENADE/blob/main/40_Sistemas_de_Informacao.pdf"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "tema": "Métricas de entrega",
+      "contexto": "Uma equipe introduziu revisão obrigatória de código e testes automatizados no pipeline de entrega. A gerência quer avaliar se a mudança realmente melhorou a qualidade sem comprometer excessivamente o fluxo de entrega.",
+      "enunciado": "Qual conjunto de indicadores fornece evidências mais adequadas para essa avaliação?",
+      "apoio": "",
+      "alternativas": {
+        "A": "número de commits por desenvolvedor, quantidade de linhas de código produzidas e número total de branches criadas.",
+        "B": "percentual de cobertura de testes apenas, pois cobertura elevada demonstra diretamente redução de defeitos em produção.",
+        "C": "velocidade média em pontos de história e quantidade de tarefas concluídas por sprint, independentemente de falhas após a implantação.",
+        "D": "taxa de defeitos que escapam para produção e taxa de falha de mudanças, analisadas em conjunto com lead time de entrega e tempo de recuperação após falhas.",
+        "E": "quantidade total de reuniões da equipe e horas dedicadas à revisão de código, pois maior esforço de processo implica maior qualidade."
+      },
+      "resposta_correta": "D",
+      "resolucao": "Defeitos em produção e taxa de falha mostram consequências para a qualidade. Lead time e tempo de recuperação mostram efeitos sobre o fluxo e a capacidade de responder a falhas.",
+      "referencias": [
+        {
+          "titulo": "DORA · métricas de entrega",
+          "url": "https://dora.dev/insights/dora-metrics-history/"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "tema": "Sistemas distribuídos",
+      "contexto": "Aplicações em nuvem podem ser executadas em máquinas locais de poucos recursos, utilizando recursos computacionais remotos de maior desempenho. O sistema deve permitir adicionar novos hosts sem comprometer o funcionamento dos demais componentes.",
+      "enunciado": "Qual modelo de sistema operacional melhor se relaciona a essa organização distribuída?",
+      "apoio": "",
+      "alternativas": {
+        "A": "monolítico.",
+        "B": "em camadas.",
+        "C": "monocamada.",
+        "D": "cliente-servidor.",
+        "E": "baseado exclusivamente em máquinas virtuais."
+      },
+      "resposta_correta": "D",
+      "resolucao": "O modelo cliente-servidor permite que clientes com poucos recursos solicitem processamento ou serviços a hosts remotos. A separação entre clientes e provedores de serviço favorece a expansão.",
+      "referencias": [
+        {
+          "titulo": "Enade 2017 · questão 22",
+          "url": "https://www.feevale.br/Comum/midias/e9a47a20-4418-4d7c-9478-2da1ffb94dbe/Prova%20Sistemas%20de%20Informa%C3%A7%C3%A3o.pdf#page=27"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2017",
+          "url": "https://github.com/flavio-mota/banco-ENADE/blob/main/40_Sistemas_de_Informacao.pdf"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "tema": "Computação em nuvem",
+      "contexto": "Em ambientes de computação em nuvem e grid, pode-se representar a infraestrutura em camadas, incluindo rede, recursos, middleware e ferramentas/aplicações.\n\nConsiderando essa organização, avalie as afirmações a seguir.\nI. A camada de rede é responsável pelas aplicações finais usadas diretamente pelos usuários.\nII. A camada de recursos reúne capacidades computacionais e de armazenamento disponibilizadas ao ambiente.\nIII. O middleware oferece serviços que abstraem, coordenam e integram os recursos distribuídos.\nIV. A camada de ferramentas e aplicações substitui integralmente as funções de rede e middleware.",
+      "enunciado": "É correto apenas o que se afirma em",
+      "apoio": "",
+      "alternativas": {
+        "A": "I e II.",
+        "B": "II e III.",
+        "C": "III e IV.",
+        "D": "I, II e IV.",
+        "E": "I, III e IV."
+      },
+      "resposta_correta": "B",
+      "resolucao": "A camada de recursos fornece processamento e armazenamento, e o middleware abstrai e coordena esses recursos. Rede e aplicações continuam desempenhando funções próprias.",
+      "referencias": [
+        {
+          "titulo": "Enade 2017 · questão 31",
+          "url": "https://www.feevale.br/Comum/midias/e9a47a20-4418-4d7c-9478-2da1ffb94dbe/Prova%20Sistemas%20de%20Informa%C3%A7%C3%A3o.pdf#page=32"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2017",
+          "url": "https://github.com/flavio-mota/banco-ENADE/blob/main/40_Sistemas_de_Informacao.pdf"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "tema": "Redes · IPv4",
+      "contexto": "Uma empresa criou uma rede virtual IPv4 10.20.0.0/22 em um provedor de nuvem e deseja dividi-la em pelo menos seis sub-redes de mesmo tamanho. Cada sub-rede precisa comportar, no mínimo, 50 endereços de host utilizáveis.",
+      "enunciado": "Considerando o endereçamento IPv4 convencional, qual é o prefixo que utiliza a menor quantidade de endereços por sub-rede atendendo ao requisito e quantas sub-redes desse tamanho cabem no bloco /22?",
+      "apoio": "",
+      "alternativas": {
+        "A": "/24, com 4 sub-redes de 254 hosts utilizáveis cada.",
+        "B": "/25, com 8 sub-redes de 126 hosts utilizáveis cada.",
+        "C": "/26, com 16 sub-redes de 62 hosts utilizáveis cada.",
+        "D": "/27, com 32 sub-redes de 30 hosts utilizáveis cada.",
+        "E": "/28, com 64 sub-redes de 14 hosts utilizáveis cada."
+      },
+      "resposta_correta": "C",
+      "resolucao": "Um /26 tem 64 endereços, dos quais 62 são utilizáveis no endereçamento IPv4 convencional. Um /27 oferece só 30 hosts. A diferença de quatro bits entre /22 e /26 permite 2⁴ = 16 sub-redes.",
+      "referencias": [
+        {
+          "titulo": "RFC 1878 · tabela de sub-redes IPv4",
+          "url": "https://www.rfc-editor.org/rfc/rfc1878"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "tema": "Segurança da informação",
+      "contexto": "A segurança da informação depende de comprometimento organizacional, políticas, controles e tratamento de riscos, e não apenas de tecnologia.\n\nConsiderando essa perspectiva, avalie as afirmações a seguir.\nI. A responsabilidade pela segurança da informação é exclusiva da equipe de TI, pois usuários e gestores não participam do processo.\nII. O comprometimento da alta direção é relevante para estabelecer diretrizes, recursos e responsabilidades de segurança.\nIII. A existência de controles técnicos elimina a necessidade de processos de conscientização e tratamento de incidentes.\nIV. Ataques e ameaças devem ser considerados na definição e revisão de controles de segurança.",
+      "enunciado": "É correto apenas o que se afirma em",
+      "apoio": "",
+      "alternativas": {
+        "A": "I e II.",
+        "B": "I e III.",
+        "C": "II e IV.",
+        "D": "I, II e III.",
+        "E": "II, III e IV."
+      },
+      "resposta_correta": "C",
+      "resolucao": "A direção estabelece diretrizes, responsabilidades e recursos, e a avaliação de ameaças orienta os controles. Usuários e gestores também participam, e processos de conscientização e resposta continuam necessários.",
+      "referencias": [
+        {
+          "titulo": "Enade 2017 · questão 33",
+          "url": "https://www.feevale.br/Comum/midias/e9a47a20-4418-4d7c-9478-2da1ffb94dbe/Prova%20Sistemas%20de%20Informa%C3%A7%C3%A3o.pdf#page=34"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2017",
+          "url": "https://github.com/flavio-mota/banco-ENADE/blob/main/40_Sistemas_de_Informacao.pdf"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "tema": "Continuidade de serviços",
+      "contexto": "",
+      "enunciado": "Em uma auditoria externa e independente destinada a verificar a efetividade do plano de contingência e recuperação de desastres de uma organização, deve-se analisar prioritariamente",
+      "apoio": "",
+      "alternativas": {
+        "A": "os sistemas de backup e a facilidade de recuperação dos dados.",
+        "B": "os registros de tentativas de violação de segurança.",
+        "C": "os pontos de vulnerabilidade da rede.",
+        "D": "a documentação dos sistemas de informação e sua utilidade para os usuários.",
+        "E": "os mecanismos de monitoração dos sistemas capazes de identificar problemas de desempenho."
+      },
+      "resposta_correta": "A",
+      "resolucao": "Entre as opções, backups e capacidade de restaurar dados têm relação direta com a recuperação de desastres. Testes de restauração dão evidência de que a recuperação é viável.",
+      "referencias": [
+        {
+          "titulo": "Enade 2014 · questão 29",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13072/SISTEMAS_DE_INFORMA__O_2014.pdf#page=25"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2014",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13073/GABARITO_SISTEMAS_DE_INFORMA__O_2014.pdf"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "tema": "Resposta a incidentes",
+      "contexto": "Uma API corporativa sofreu acesso indevido após um token de integração ser publicado acidentalmente em um repositório público. Os registros indicam que o token permitia consultar um volume de dados muito maior do que o necessário para a aplicação que o utilizava.",
+      "enunciado": "Qual resposta trata de forma mais completa a causa imediata e a redução do risco de recorrência?",
+      "apoio": "",
+      "alternativas": {
+        "A": "revogar e rotacionar o token exposto, investigar os logs, restringir privilégios, armazenar segredos em serviço apropriado e criar alertas para uso anômalo ou exportações incomuns.",
+        "B": "alterar a senha dos usuários da aplicação e manter o token atual, pois o incidente ocorreu fora do mecanismo de autenticação de pessoas.",
+        "C": "bloquear temporariamente todo o tráfego externo para a API, sem alterar credenciais ou permissões, até que a investigação seja concluída.",
+        "D": "criptografar o banco de dados em repouso, pois isso impede que um token válido seja utilizado para consultar informações pela aplicação.",
+        "E": "excluir os registros de acesso relacionados ao incidente para evitar que informações sobre a arquitetura de segurança sejam expostas durante auditorias."
+      },
+      "resposta_correta": "A",
+      "resolucao": "Revogar o token interrompe o uso daquela credencial e revisar os registros ajuda a medir o impacto. Reduzir os privilégios, proteger os segredos e monitorar anomalias diminui o risco de recorrência.",
+      "referencias": [
+        {
+          "titulo": "GitHub Docs · credenciais expostas",
+          "url": "https://docs.github.com/en/code-security/tutorials/remediate-leaked-secrets/remediating-a-leaked-secret"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "tema": "Estatística descritiva",
+      "contexto": "Uma turma obteve as seguintes frequências de notas em uma avaliação:\nNotas: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10\nFrequências: 0, 0, 0, 1, 2, 2, 2, 2, 2, 1, 0",
+      "enunciado": "Avalie as afirmações:",
+      "apoio": "I. média = 6;\nII. mediana = 6;\nIII. desvio-padrão populacional < 3;\nIV. conjunto amodal;\nV. a nota 3 situa-se no primeiro quartil.",
+      "alternativas": {
+        "A": "I, II e III, apenas.",
+        "B": "I, II e V, apenas.",
+        "C": "I, III e IV, apenas.",
+        "D": "II, IV e V, apenas.",
+        "E": "III, IV e V, apenas."
+      },
+      "resposta_correta": null,
+      "resolucao": "A média e a mediana são 6. O desvio-padrão populacional é √(38 ÷ 12) ≈ 1,78, então III é verdadeira. As notas de 4 a 8 empatam como modas. A nota 3 pertence ao quarto inferior dos dados e fica abaixo do valor de Q1. Nessa leitura de V, I, II, III e V são verdadeiras, combinação ausente nas alternativas. O gabarito original de 2017 marca B, que omite III.",
+      "referencias": [
+        {
+          "titulo": "Enade 2017 · questão 24",
+          "url": "https://www.feevale.br/Comum/midias/e9a47a20-4418-4d7c-9478-2da1ffb94dbe/Prova%20Sistemas%20de%20Informa%C3%A7%C3%A3o.pdf#page=29"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2017",
+          "url": "https://github.com/flavio-mota/banco-ENADE/blob/main/40_Sistemas_de_Informacao.pdf"
+        },
+        {
+          "titulo": "NIST · primeiro quartil",
+          "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/boxplot.htm"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "tema": "Manutenção de software",
+      "contexto": "Uma organização de serviços de software acompanha métricas de manutenção. Entre as perguntas de gestão estão: quantos problemas afetam clientes, quanto tempo é necessário para corrigir um problema urgente, quanto custa uma entrega de manutenção, como os custos são alocados, que tipos de mudanças são realizadas, quanto esforço é gasto por tipo de mudança e quão difícil é uma entrega.\n\nA organização pretende reduzir o tempo de entrega de manutenção sem romper o acordo estabelecido com o cliente.",
+      "enunciado": "Qual métrica é mais diretamente adequada para acompanhar esse objetivo?",
+      "apoio": "",
+      "alternativas": {
+        "A": "custo por entrega.",
+        "B": "número de mudanças por tipo.",
+        "C": "número de solicitações de mudança.",
+        "D": "número de recursos computacionais utilizados.",
+        "E": "tempo entre o levantamento do problema e a aceitação da mudança."
+      },
+      "resposta_correta": "E",
+      "resolucao": "Medir o intervalo entre o levantamento do problema e a aceitação da mudança acompanha diretamente o prazo até a entrega aceita pelo cliente.",
+      "referencias": [
+        {
+          "titulo": "Enade 2014 · questão 24",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13072/SISTEMAS_DE_INFORMA__O_2014.pdf#page=22"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2014",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13073/GABARITO_SISTEMAS_DE_INFORMA__O_2014.pdf"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "tema": "Estatística descritiva",
+      "contexto": "Durante um teste, foram observados os seguintes tempos de resposta de um serviço, em milissegundos:\n180, 185, 190, 195, 200, 205, 210, 2500\nA equipe calculou a média e concluiu que o serviço apresenta latência típica próxima de 483 ms.",
+      "enunciado": "A interpretação mais adequada desses dados é",
+      "apoio": "",
+      "alternativas": {
+        "A": "a conclusão está correta, pois a média representa necessariamente o comportamento típico quando todas as observações foram coletadas corretamente.",
+        "B": "o valor de 2500 ms deve ser removido automaticamente, pois qualquer observação muito distante das demais é um erro de medição.",
+        "C": "a mediana também é aproximadamente 483 ms, confirmando que os tempos se concentram ao redor desse valor.",
+        "D": "a média foi fortemente influenciada por uma observação extrema; convém analisar também mediana e percentis de latência, além de investigar a ocorrência do pico.",
+        "E": "o conjunto demonstra que a variabilidade é baixa, pois sete das oito observações estão abaixo da média calculada."
+      },
+      "resposta_correta": "D",
+      "resolucao": "O pico de 2 500 ms desloca a média para 483,125 ms, enquanto a mediana é 197,5 ms. Mediana e percentis ajudam a descrever a distribuição, e o pico merece investigação.",
+      "referencias": []
+    },
+    {
+      "id": 37,
+      "tema": "Estruturas de dados",
+      "contexto": "Considere a estrutura de dados pilha, na qual as operações de inserção e remoção ocorrem no topo da estrutura. O último elemento inserido é o primeiro a ser removido.",
+      "enunciado": "Essa disciplina de acesso é conhecida como",
+      "apoio": "",
+      "alternativas": {
+        "A": "FIFO (First In, First Out).",
+        "B": "acesso aleatório.",
+        "C": "LIFO (Last In, First Out).",
+        "D": "ordenação por prioridade.",
+        "E": "busca binária."
+      },
+      "resposta_correta": "C",
+      "resolucao": "Em uma pilha, o último item inserido é o primeiro retirado. Essa ordem é chamada LIFO, do inglês Last In, First Out.",
+      "referencias": [
+        {
+          "titulo": "NIST · definição de LIFO",
+          "url": "https://xlinux.nist.gov/dads/HTML/lastfirstout.html"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "tema": "Pesquisa operacional",
+      "contexto": "Um programador/desenvolvedor trabalha em dois módulos, Estoque (E) e Vendas (V). A tabela apresenta o custo de cada hora de trabalho por atividade.\nHá um orçamento máximo de $30 para programação e $48 para desenvolvimento.",
+      "enunciado": "Considerando E e V como as quantidades de horas destinadas, respectivamente, aos módulos de estoque e vendas, qual restrição representa o orçamento de programação?",
+      "apoio": "[Tabela: Programação -> Estoque: $3 | Vendas: $3; Desenvolvimento -> Estoque: $6 | Vendas: $3]",
+      "alternativas": {
+        "A": "3E + 3V ≤ 30.",
+        "B": "3E + 3V ≥ 30.",
+        "C": "3E + 3V ≤ 48.",
+        "D": "6E + 3V ≤ 30.",
+        "E": "6E + 3V ≥ 48."
+      },
+      "resposta_correta": "A",
+      "resolucao": "Cada hora de programação custa $3 nos dois módulos. O orçamento de $30 admite a igualdade, então 3E + 3V ≤ 30. Os sinais foram restaurados conforme o caderno do Enade 2014, cujo gabarito confirma A.",
+      "referencias": [
+        {
+          "titulo": "Enade 2014 · questão 12",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13072/SISTEMAS_DE_INFORMA__O_2014.pdf#page=13"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2014",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13073/GABARITO_SISTEMAS_DE_INFORMA__O_2014.pdf"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "tema": "Cidadania digital",
+      "contexto": "Telecentros são espaços que oferecem acesso público às tecnologias de informação e comunicação, podendo incluir conexão à internet e ações de formação.\n\nAvalie as asserções a seguir e a relação proposta entre elas.\nI. O acesso e a capacitação oferecidos por telecentros podem contribuir para o exercício da cidadania.\nPORQUE\nII. Os telecentros garantem o acesso à informação e ao conhecimento, promovem criatividade e asseguram a inserção de seus usuários no mercado de trabalho.",
+      "enunciado": "A respeito dessas asserções, assinale a opção correta.",
+      "apoio": "",
+      "alternativas": {
+        "A": "As asserções I e II são proposições verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.",
+        "D": "A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.",
+        "E": "As asserções I e II são proposições falsas."
+      },
+      "resposta_correta": "C",
+      "resolucao": "Acesso e capacitação podem favorecer o exercício da cidadania. Esses serviços não garantem que cada usuário consiga ingressar no mercado de trabalho, o que torna falsa a segunda asserção.",
+      "referencias": [
+        {
+          "titulo": "Enade 2014 · questão 33",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13072/SISTEMAS_DE_INFORMA__O_2014.pdf#page=28"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2014",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13073/GABARITO_SISTEMAS_DE_INFORMA__O_2014.pdf"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "tema": "Grafos",
+      "contexto": "Uma plataforma de marketplace modelou as transações entre contas como um grafo: cada conta é um vértice e uma aresta liga duas contas quando existe transferência financeira entre elas. A equipe de prevenção a fraudes deseja identificar contas que funcionam como pontes entre grupos que, de outro modo, teriam pouca conexão entre si.",
+      "enunciado": "Qual abordagem é mais adequada para apoiar essa análise?",
+      "apoio": "",
+      "alternativas": {
+        "A": "calcular o grau de cada vértice e apresentar um gráfico de barras com as contas de maior número de conexões, pois os vértices com mais vizinhos são necessariamente os principais intermediários entre grupos.",
+        "B": "representar a rede como grafo e analisar a centralidade de intermediação (betweenness), destacando visualmente os vértices que aparecem com frequência em caminhos entre diferentes partes da rede.",
+        "C": "ordenar as contas pelo valor financeiro total movimentado e apresentar um gráfico de setores, pois contas com maior participação monetária são as que conectam mais comunidades.",
+        "D": "executar detecção de comunidades e selecionar automaticamente as contas pertencentes à maior comunidade, pois o tamanho do grupo determina quais vértices funcionam como pontes.",
+        "E": "construir uma matriz de adjacência em mapa de calor e priorizar as contas com maior coeficiente de agrupamento local, pois alta coesão entre vizinhos caracteriza vértices de intermediação entre comunidades."
+      },
+      "resposta_correta": "B",
+      "resolucao": "A centralidade de intermediação mede quantas vezes um vértice aparece em caminhos mais curtos entre outros vértices. Isso ajuda a localizar pontes, inclusive contas com poucas conexões.",
+      "referencias": [
+        {
+          "titulo": "NetworkX · centralidade de intermediação",
+          "url": "https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.centrality.betweenness_centrality.html"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "tema": "Computação distribuída",
+      "contexto": "Um cluster é um conjunto de computadores interligados que trabalham de forma coordenada e podem ser percebidos como um único recurso computacional.\n\nConsiderando as características de clusters, avalie as afirmações a seguir.\nI. Um cluster exige que todos os nós compartilhem obrigatoriamente a mesma memória física principal.\nII. A adição de nós a um cluster sempre reduz o desempenho por aumentar a comunicação entre máquinas.\nIII. Clusters podem ser utilizados para aumentar disponibilidade ou capacidade de processamento.\nIV. A relação custo/desempenho pode ser uma vantagem de clusters construídos com computadores de uso geral.",
+      "enunciado": "É correto apenas o que se afirma em",
+      "apoio": "",
+      "alternativas": {
+        "A": "I e II.",
+        "B": "I e III.",
+        "C": "III e IV.",
+        "D": "I, II e IV.",
+        "E": "II, III e IV."
+      },
+      "resposta_correta": "C",
+      "resolucao": "Clusters podem aumentar disponibilidade ou capacidade de processamento, inclusive com hardware de uso geral. Os nós não precisam compartilhar memória principal, e o efeito de adicionar nós depende da carga e da comunicação.",
+      "referencias": [
+        {
+          "titulo": "Enade 2017 · questão 34",
+          "url": "https://www.feevale.br/Comum/midias/e9a47a20-4418-4d7c-9478-2da1ffb94dbe/Prova%20Sistemas%20de%20Informa%C3%A7%C3%A3o.pdf#page=34"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2017",
+          "url": "https://github.com/flavio-mota/banco-ENADE/blob/main/40_Sistemas_de_Informacao.pdf"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "tema": "Modelagem de processos · BPMN",
+      "contexto": "Uma companhia aérea representa em BPMN o processo de atendimento a um pedido de passagem. O processo inclui o recebimento do pedido, a verificação de disponibilidade do voo, a checagem de crédito, o cumprimento do pedido e o envio da fatura. Quando não há voo disponível, o processo termina como pedido fracassado.",
+      "enunciado": "Para aumentar a possibilidade de retorno positivo ao cliente quando o voo solicitado estiver indisponível, a melhor alteração no processo é",
+      "apoio": "(Nota: Fluxo BPMN com gateway “Voo disponível?” levando a pedido fracassado no caminho negativo.)",
+      "alternativas": {
+        "A": "remover o evento intermediário de tempo após o pedido de passagem.",
+        "B": "adicionar, na raia Comercial, uma atividade de oferecer outro voo ao cliente.",
+        "C": "alterar a atividade “Enviar fatura” para uma tarefa de serviço.",
+        "D": "alterar o gateway “Crédito OK?” para um gateway inclusivo.",
+        "E": "transformar a atividade “Checar crédito” em um subprocesso."
+      },
+      "resposta_correta": "B",
+      "resolucao": "Oferecer outro voo no ramo em que o pedido original não pode ser atendido cria uma alternativa comercial antes de encerrar o processo.",
+      "referencias": [
+        {
+          "titulo": "Enade 2014 · questão 32",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13072/SISTEMAS_DE_INFORMA__O_2014.pdf#page=28"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2014",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13073/GABARITO_SISTEMAS_DE_INFORMA__O_2014.pdf"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "tema": "Gestão de projetos",
+      "contexto": "Durante um projeto de software, o requisito original prevê uma planilha para apresentar determinada informação. A equipe identifica que um gráfico pode comunicar melhor os dados e propõe a mudança.",
+      "enunciado": "De acordo com o controle integrado de mudanças, o gerente de projeto deve",
+      "apoio": "",
+      "alternativas": {
+        "A": "autorizar a mudança imediatamente e apenas registrá-la depois da implementação.",
+        "B": "ignorar a proposta, pois qualquer modificação que não conste do escopo inicial deve ser rejeitada.",
+        "C": "analisar os impactos da mudança e submetê-la ao cliente ou instância responsável pela aprovação, independentemente de parecer pequena ou grande.",
+        "D": "analisar os impactos e submetê-la ao cliente somente se o impacto em prazo ou custo for elevado.",
+        "E": "autorizar a mudança sem registrá-la caso o impacto seja considerado pequeno."
+      },
+      "resposta_correta": "C",
+      "resolucao": "A proposta precisa ter seus impactos avaliados e seguir a instância de aprovação definida para o projeto. Registrar a decisão mantém o controle sobre a mudança de escopo.",
+      "referencias": [
+        {
+          "titulo": "Enade 2014 · questão 25",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13072/SISTEMAS_DE_INFORMA__O_2014.pdf#page=22"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2014",
+          "url": "https://itabaiana.ufs.br/uploads/page_attach/path/13073/GABARITO_SISTEMAS_DE_INFORMA__O_2014.pdf"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "tema": "Design de interação",
+      "contexto": "O projeto de interação envolve atividades como identificar necessidades e estabelecer requisitos, desenvolver alternativas de projeto, construir versões interativas e avaliar o resultado.\n\nConsiderando o projeto de interação, avalie as afirmações a seguir.\nI. O projeto de interação pode complementar o ciclo de vida de desenvolvimento de software.\nII. A participação dos usuários é dispensável, pois a equipe de desenvolvimento conhece todas as regras necessárias ao projeto de interfaces Web.\nIII. A observação de outros projetos de interação pode estimular a criação de soluções alternativas.\nIV. A prototipação facilita a obtenção de feedback dos usuários antes da solução final.",
+      "enunciado": "É correto apenas o que se afirma em",
+      "apoio": "",
+      "alternativas": {
+        "A": "I, apenas.",
+        "B": "II e IV, apenas.",
+        "C": "I, II e III, apenas.",
+        "D": "I, III e IV, apenas.",
+        "E": "II, III e IV, apenas."
+      },
+      "resposta_correta": "D",
+      "resolucao": "O design de interação pode complementar o desenvolvimento, buscar referência em outras soluções e usar protótipos para colher feedback cedo. A participação dos usuários é importante para conhecer necessidades e avaliar as alternativas.",
+      "referencias": [
+        {
+          "titulo": "Enade 2017 · questão 16",
+          "url": "https://www.feevale.br/Comum/midias/e9a47a20-4418-4d7c-9478-2da1ffb94dbe/Prova%20Sistemas%20de%20Informa%C3%A7%C3%A3o.pdf#page=22"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2017",
+          "url": "https://github.com/flavio-mota/banco-ENADE/blob/main/40_Sistemas_de_Informacao.pdf"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "tema": "Arquitetura de sistemas",
+      "contexto": "Os Sistemas de Informação ampliaram sua perspectiva de atuação do simples uso do computador para aplicações gerenciais e estratégicas nas organizações. Nesse contexto, a Arquitetura de Sistemas de Informação (ASI) permite representar a organização e os elementos envolvidos no desenvolvimento e na implantação de sistemas.\n\nAvalie as asserções a seguir e a relação proposta entre elas.\nI. A ASI permite mapear uma organização considerando os elementos envolvidos no desenvolvimento e na implementação de sistemas de informação.\nPORQUE\nII. A ASI busca inter-relacionar dados e disponibilizar recursos de hardware, software e redes para processar transações, produzir informações e apoiar domínios de aplicação.",
+      "enunciado": "A respeito dessas asserções, assinale a opção correta.",
+      "apoio": "",
+      "alternativas": {
+        "A": "As asserções I e II são proposições verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.",
+        "D": "A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.",
+        "E": "As asserções I e II são proposições falsas."
+      },
+      "resposta_correta": "A",
+      "resolucao": "Ao relacionar dados, recursos tecnológicos e domínios de aplicação, a ASI oferece a base para mapear como os elementos dos sistemas de informação apoiam a organização. A segunda asserção explica a primeira.",
+      "referencias": [
+        {
+          "titulo": "Enade 2017 · questão 15",
+          "url": "https://www.feevale.br/Comum/midias/e9a47a20-4418-4d7c-9478-2da1ffb94dbe/Prova%20Sistemas%20de%20Informa%C3%A7%C3%A3o.pdf#page=21"
+        },
+        {
+          "titulo": "Gabarito do caderno de 2017",
+          "url": "https://github.com/flavio-mota/banco-ENADE/blob/main/40_Sistemas_de_Informacao.pdf"
+        }
+      ]
+    }
+  ]
+}

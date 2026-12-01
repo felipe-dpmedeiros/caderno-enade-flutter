@@ -1,0 +1,16 @@
+# Flutter/build artifacts (project lives in caderno_enade/)
+caderno_enade/.dart_tool/
+caderno_enade/.idea/
+caderno_enade/.flutter-plugins
+caderno_enade/.flutter-plugins-dependencies
+caderno_enade/build/
+caderno_enade/.gradle/
+caderno_enade/local.properties
+caderno_enade/**/.DS_Store
+
+# Scratch
+raw.png
+screen*.png
+crop*.png
+*.log
+Crazy_Profiler_*.txt
