@@ -2,7 +2,31 @@
 
 Simulado de provas com estética de caderno de prova: sorteio de 10 questões, cartão-resposta, marcações e rascunho independentes, notas e resolução por questão, e histórico de desempenho com gráfico de evolução.
 
+**Neste repositório, dois projetos:**
+
+- **App Flutter (Android)** — o simulado de provas, em [`caderno_enade/`](caderno_enade): 45 questões em 42 temas, cartão-resposta, rascunho por questão, nota e histórico. Detalhes abaixo.
+- **Comercial** — trailer animado de 30 s com **Remotion** (`caderno_enade/comercial/`). Veja o vídeo e os detalhes no [README do comercial](caderno_enade/comercial/README.md).
+
 ![Caderno Enade](docs/assets/images/hero.png)
+
+## Comercial
+
+Trailer animado de **30 s** (1920×1080 @ 60 fps) promovendo o Caderno Enade, construído com **Remotion** (React para vídeo) — cortes de cena sincronizados à batida da trilha de fundo (~122 BPM), motion graphics fortes e a paleta do app (papel creme, bordõ, dourado). Sem voz: só música e texto on-screen, em português.
+
+<video src="caderno_enade/comercial/out/Commercial.mp4" controls playsinline title="Comercial do Caderno Enade"></video>
+
+[Assistir / baixar o comercial](caderno_enade/comercial/out/Commercial.mp4)
+
+O vídeo tem 6 cenas:
+
+1. **Hook** — "Modelos de fronteira de meses atrás, agora na sua máquina"
+2. **Produto** — Caderno Enade (Flutter multiplataforma) + screenshot do app
+3. **Detalhe** — cartão-resposta, rascunho, histórico + GIF animado
+4. **Selos** — "Inkling 2 Mini · RTX 5060 Ti 16 GB" + "26B parâmetros · ~3 bits"
+5. **Créditos** — Thinking Machines + ISTA-DASLab (GSQ-RCO GGUF)
+6. **Final** — "Este vídeo foi feito pelo próprio Inkling."
+
+O código do comercial vive em [`caderno_enade/comercial/`](caderno_enade/comercial) — ver o [README do comercial](caderno_enade/comercial/README.md).
 
 ## O que é
 
@@ -97,12 +121,16 @@ docs/assets/
   images/    hero.png, home.png, exam.png, carta.png, results.png, history.png
   gifs/      flow.gif
 caderno-enade-referencia.txt   referência bruto (45 questões)
-caderno_enade/                projeto Flutter
+caderno_enade/                projeto Flutter (app)
   assets/caderno_enade.json    banco de 45 questões
   assets/fonts/Lora.ttf        tipografia
   lib/                         fonte Dart
   test/                        testes de scoring
   android/                     build de release
+  comercial/                   projeto Remotion (comercial de 30 s)
+    src/                       composição + 6 cenas
+    public/                    screenshots, logos, fonte Lora
+    out/Commercial.mp4         vídeo final (commitado)
 ```
 
 ## Convenções de dados

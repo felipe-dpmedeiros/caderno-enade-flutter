@@ -4,6 +4,13 @@ App Android para simulado de provas (10 questões por tentativa, cartão-respost
 
 A documentação completa — instalação, build, capturas de tela e referências — está no [README do repositório raiz](../README.md).
 
+## Comercial
+
+Trailer animado de 30 s (1920×1080 @ 60 fps, Remotion) — commitado em `comercial/out/Commercial.mp4`.
+
+- Veja o vídeo e as cenas no [README raiz](../README.md#comercial)
+- Detalhes e como rodar o Remotion em [`comercial/README.md`](comercial/README.md)
+
 ## Build
 
 ```bash

@@ -14,3 +14,18 @@ screen*.png
 crop*.png
 *.log
 Crazy_Profiler_*.txt
+
+# Music (not needed in the public repo)
+*.mp3
+
+# Derived audio analysis artifacts (not needed in the repo)
+*.npy
+
+# Working copies of video assets - canonical copies live in caderno_enade/comercial/public/
+/thinking-machines-logo.png
+/ista-daslab-logo.webp
+
+# OS noise
+*.DS_Store
+desktop.ini
+Thumbs.db

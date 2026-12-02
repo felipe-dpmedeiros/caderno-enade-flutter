@@ -1,0 +1,11 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Render artifacts (stills, logs). The finished video is kept in the repo.
+out/*
+!out/Commercial.mp4
+
+# Music is not committed (see root .gitignore).
+public/music.mp3
