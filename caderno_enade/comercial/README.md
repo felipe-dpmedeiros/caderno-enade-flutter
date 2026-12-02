@@ -2,9 +2,9 @@
 
 Trailer animado de **30 s** (1920×1080 @ 60 fps) para promover o Caderno Enade — construído com **Remotion** (React para vídeo), no tema visual do app (papel creme, bordô, dourado), sem voz, com a trilha de fundo como única música.
 
-<video controls playsinline title="Comercial do Caderno Enade" src="https://raw.githubusercontent.com/felipe-dpmedeiros/caderno-enade-flutter/main/caderno_enade/comercial/out/Commercial.mp4" style="width:100%;border-radius:10px"></video>
 
-[Assistir / baixar o comercial (raw)](https://github.com/felipe-dpmedeiros/caderno-enade-flutter/raw/main/caderno_enade/comercial/out/Commercial.mp4)
+> **Nota:** o GitHub não renderiza `<video>` dentro do README — o vídeo é distribuído como asset da release.
+> [📥 Baixar o comercial (v1.0)](https://github.com/felipe-dpmedeiros/caderno-enade-flutter/releases/download/v1.0/Commercial.mp4)
 
 > O vídeo pronto está em `out/Commercial.mp4` (commitado neste repositório).
 

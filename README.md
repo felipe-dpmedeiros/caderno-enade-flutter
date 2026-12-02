@@ -13,9 +13,9 @@ Simulado de provas com estética de caderno de prova: sorteio de 10 questões, c
 
 Trailer animado de **30 s** (1920×1080 @ 60 fps) promovendo o Caderno Enade, construído com **Remotion** (React para vídeo) — cortes de cena sincronizados à batida da trilha de fundo (~122 BPM), motion graphics fortes e a paleta do app (papel creme, bordõ, dourado). Sem voz: só música e texto on-screen, em português.
 
-<video controls playsinline title="Comercial do Caderno Enade" src="https://raw.githubusercontent.com/felipe-dpmedeiros/caderno-enade-flutter/main/caderno_enade/comercial/out/Commercial.mp4" style="width:100%;border-radius:10px"></video>
 
-[Assistir / baixar o comercial (raw)](https://github.com/felipe-dpmedeiros/caderno-enade-flutter/raw/main/caderno_enade/comercial/out/Commercial.mp4)
+> **Nota:** o GitHub não renderiza `<video>` dentro do README — o vídeo é distribuído como asset da release.
+> [📥 Baixar o comercial (v1.0)](https://github.com/felipe-dpmedeiros/caderno-enade-flutter/releases/download/v1.0/Commercial.mp4)
 
 O vídeo tem 6 cenas:
 
